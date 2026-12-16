@@ -1,0 +1,3 @@
+# Como contribuir
+
+Leia [Arquitetura](docs/Arquitetura.md), [Segurança](docs/Seguranca.md) e [Publicação](docs/Publicacao.md). Use um clone de desenvolvimento separado do cofre pessoal. Abra issue com plataforma, versões, passos mínimos, resultado esperado e observado; não inclua informações privadas ou materiais de curso. Envie mudanças pequenas com testes e documentação atualizados. Preserve notas existentes, caminhos relativos, UTF-8, quatro templates e o foco pedagógico. Não adicione dependências ou infraestrutura sem justificativa. Inclua arquivos novos destinados à publicação em DISTRIBUICAO.txt. Ao contribuir, confirme que tem direito de distribuir o conteúdo sob a licença do projeto.

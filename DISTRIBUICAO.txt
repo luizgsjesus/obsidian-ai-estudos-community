@@ -1,0 +1,39 @@
+.gitignore
+ABRIR-CLAUDE.cmd
+ABRIR-OBSIDIAN.cmd
+CHANGELOG.md
+CONTRIBUTING.md
+INSTALAR-WINDOWS.cmd
+LICENSE
+README.md
+RELATORIO-TESTES.txt
+SECURITY.md
+docs/Arquitetura.md
+docs/Manual.md
+docs/Manutencao.md
+docs/Primeiros-estudos.md
+docs/Publicacao.md
+docs/Seguranca.md
+docs/Validacao.md
+iniciar-claude.sh
+modelo/.claude/settings.json
+modelo/.obsidian/app.json
+modelo/.obsidian/community-plugins.json
+modelo/.obsidian/core-plugins.json
+modelo/.obsidian/templates.json
+modelo/CLAUDE.md
+modelo/Caderno de erros/.gitkeep
+modelo/Disciplinas/.gitkeep
+modelo/Início.md
+modelo/Padrao_de_Revisoes_e_Mapas.md
+modelo/Referências/.gitkeep
+modelo/Revisões/.gitkeep
+modelo/Revisões/Exemplo - revisão e mapas.md
+modelo/Templates/Conteúdo teórico.md
+modelo/Templates/Erro.md
+modelo/Templates/Mapa mental.md
+modelo/Templates/Revisão.md
+preparar.sh
+publicar-github.sh
+scripts/instalar.ps1
+scripts/preparar.ps1

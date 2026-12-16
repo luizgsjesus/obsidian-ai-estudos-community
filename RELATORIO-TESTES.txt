@@ -1,0 +1,11 @@
+Community 0.1.1 — documentação e empacotamento
+OK JSON parse de todos os arquivos de configuração.
+OK bash -n de todos os scripts Bash.
+OK preparação Linux em diretório temporário com espaços e acento.
+OK segunda execução preserva nota pessoal de teste.
+OK quatro templates copiados.
+OK git check-ignore para nota pessoal.
+OK links Markdown locais da documentação.
+OK lista de distribuição inclui todos os arquivos do pacote (exceto a própria lista, copiada separadamente pelo publicador).
+PENDENTE PowerShell/CMD e WinGet em Windows real; autenticação, renderização Obsidian, restauração integral e publicação remota.
+Nenhum arquivo do ambiente pessoal foi acessado ou alterado por esta atualização.

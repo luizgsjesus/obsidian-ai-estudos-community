@@ -1,0 +1,12 @@
+/estudos-pessoais/
+*.zip
+*.log
+.env
+.env.*
+**/.claude/settings.local.json
+**/.obsidian/workspace*.json
+**/.obsidian/plugins/
+**/.obsidian/community-plugins.json
+**/.DS_Store
+**/Thumbs.db
+!modelo/.obsidian/community-plugins.json

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "disableBypassPermissionsMode": "disable",
+    "deny": [
+      "Bash",
+      "PowerShell",
+      "Read(./.obsidian/**)",
+      "Edit(./.obsidian/**)",
+      "Edit(./.claude/**)",
+      "Edit(./CLAUDE.md)",
+      "Edit(./Padrao_de_Revisoes_e_Mapas.md)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}
